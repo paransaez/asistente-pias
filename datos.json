@@ -1,0 +1,158 @@
+[
+    {
+        "id": "bienvenida",
+        "reply": "Hola 👋, soy el asistente de PIAS. ¿Qué información necesitas?",
+        "options": [
+            {
+                "label": "ℹ️ Información - Usuario Pias",
+                "reply_id": "usuario_pias"
+            },
+            {
+                "label": "ℹ️ Información - Web Service",
+                "reply_id": "web_service"
+            },
+            {
+                "label": "ℹ️ Información - Informe Finacieros",
+                "reply_id": "informe_financiero"
+            }
+        ]
+    },
+    {
+        "id": "usuario_pias",
+        "reply": "Selecciona la opción que necesitas sobre tu cuenta de Usuario PIAS:",
+        "options": [
+            {
+                "label": "➕ Crear Usuario",
+                "reply_id": "crear_usuario"
+            },
+            {
+                "label": "🔑 Olvido su clave",
+                "reply_id": "olvido_clave"
+            },
+            {
+                "label": "🔒 Usuario bloqueado",
+                "reply_id": "usuario_bloqueado"
+            },
+            {
+                "label": "⬅️ Volver al inicio",
+                "reply_id": "bienvenida"
+            }
+        ]
+    },
+    {
+        "id": "crear_usuario",
+        "reply": "Para que una entidad administradora pueda crear o actualizar un contacto administrador y sus credenciales de acceso en el sistema de información PIAS, es necesario enviar un oficio, firmado por la autoridad máxima de la entidad, a las siguientes direcciones de correo electrónico: <strong>pias@suseso.cl</strong> y <strong>oficinadepartes@suseso.cl</strong>.<br><br>Este oficio debe estar dirigido a la Superintendenta de Seguridad Social e incluir los siguientes datos:<br><br><strong>Asunto:</strong> [pias] cod_entidad - solicitud de claves de acceso<br><br><strong>Mensaje:</strong> Especificar<br><ul><li>Nombre de la Entidad: *</li><li>Rut de la Entidad: *</li><li>Dirección: *</li><li>Nombre de contacto administrador PIAS: * (solo un administrador, el entregará más usuarios y claves)</li><li>Run: *</li><li>Cargo: *</li><li>Teléfono: *</li><li>Email: * (debe ser un correo electrónico de la Entidad)</li></ul><br><strong>Usuarios no administradores de la Entidad:</strong><br>Deberán solicitar las claves de acceso a su administrador de usuarios respectivo.",
+        "options": [
+            {
+                "label": "⬅️ Volver a Usuario PIAS",
+                "reply_id": "usuario_pias"
+            },
+            {
+                "label": "🏠 Volver al inicio",
+                "reply_id": "bienvenida"
+            }
+        ]
+    },
+    {
+        "id": "olvido_clave",
+        "reply": "Use el botón <strong>\"Recuperar Contraseña\"</strong> en el inicio de la plataforma PIAS y revise su correo registrado en el registro como usuario.",
+        "options": [
+            {
+                "label": "⬅️ Volver a Usuario PIAS",
+                "reply_id": "usuario_pias"
+            },
+            {
+                "label": "🏠 Volver al inicio",
+                "reply_id": "bienvenida"
+            }
+        ]
+    },
+    {
+        "id": "usuario_bloqueado",
+        "reply": "El sistema PIAS desbloquea automáticamente su cuenta tras <strong>30 minutos</strong>. Debe salir y volver a conectarse con sus credenciales.",
+        "options": [
+            {
+                "label": "⬅️ Volver a Usuario PIAS",
+                "reply_id": "usuario_pias"
+            },
+            {
+                "label": "🏠 Volver al inicio",
+                "reply_id": "bienvenida"
+            }
+        ]
+    },
+    {
+        "id": "web_service",
+        "reply": "Selecciona la sección de Web Service que necesitas:",
+        "options": [
+            {
+                "label": "🧪 [ENDPOINTS QA *.suseso.gob.cl]",
+                "reply_id": "ws_qa"
+            },
+            {
+                "label": "🚀 [ENDPOINTS PRODUCCIÓN *.suseso.gob.cl]",
+                "reply_id": "ws_prod"
+            },
+            {
+                "label": "⚠️ [IMPORTANTES]",
+                "reply_id": "ws_importantes"
+            },
+            {
+                "label": "🏠 Volver al inicio",
+                "reply_id": "bienvenida"
+            }
+        ]
+    },
+    {
+        "id": "ws_qa",
+        "reply": "<strong>[ENDPOINTS QA *.suseso.gob.cl]</strong><br><br><strong>SOAP QA:</strong><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Autenticación</div><div class=\"ep-url\">https://pias-proxy-qa.suseso.gob.cl/api/proxy/Autenticacion?wsdl</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Consulta Causante</div><div class=\"ep-url\">https://pias-proxy-qa.suseso.gob.cl/api/proxy/ConsultaCausante?wsdl</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Ingreso Reconocimiento</div><div class=\"ep-url\">https://pias-proxy-qa.suseso.gob.cl/api/proxy/IngresoReconocimiento?wsdl</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Actualizar Causante</div><div class=\"ep-url\">https://pias-proxy-qa.suseso.gob.cl/api/proxy/ActualizarCausante?wsdl</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Extinción Reconocimiento</div><div class=\"ep-url\">https://pias-proxy-qa.suseso.gob.cl/api/proxy/ExtincionReconocimiento?wsdl</div></div><br><strong>REST QA:</strong><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-auth\">TOKEN</span>Login</div><div class=\"ep-url\">https://pias-api-qa.suseso.gob.cl/api/servicio/autentificacion/login/service</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-get\">GET</span>Consulta Causante</div><div class=\"ep-url\">https://pias-api-qa.suseso.gob.cl/api/servicio/reconocimiento/service</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-post\">POST</span>Ingreso Reconocimiento</div><div class=\"ep-url\">https://pias-api-qa.suseso.gob.cl/api/servicio/reconocimiento/service</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-post\">POST</span>Actualización Causante</div><div class=\"ep-url\">https://pias-api-qa.suseso.gob.cl/api/servicio/reconocimiento/causante/service</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-post\">POST</span>Extinción Reconocimiento</div><div class=\"ep-url\">https://pias-api-qa.suseso.gob.cl/api/servicio/reconocimiento/extincion/service</div></div>",
+        "options": [
+            {
+                "label": "⬅️ Volver a Web Service",
+                "reply_id": "web_service"
+            },
+            {
+                "label": "🏠 Volver al inicio",
+                "reply_id": "bienvenida"
+            }
+        ]
+    },
+    {
+        "id": "ws_prod",
+        "reply": "<strong>[ENDPOINTS PRODUCCIÓN *.suseso.gob.cl]</strong><br><br><strong>SOAP PRODUCCIÓN:</strong><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Autenticación</div><div class=\"ep-url\">https://pias-proxy.suseso.gob.cl/api/proxy/Autenticacion?wsdl</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Ingreso Reconocimiento</div><div class=\"ep-url\">https://pias-proxy.suseso.gob.cl/api/proxy/IngresoReconocimiento?wsdl</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Extinción Reconocimiento</div><div class=\"ep-url\">https://pias-proxy.suseso.gob.cl/api/proxy/ExtincionReconocimiento?wsdl</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Actualizar Causante</div><div class=\"ep-url\">https://pias-proxy.suseso.gob.cl/api/proxy/ActualizarCausante?wsdl</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-soap\">WSDL</span>Consulta Causante</div><div class=\"ep-url\">https://pias-proxy.suseso.gob.cl/api/proxy/ConsultaCausante?wsdl</div></div><br><strong>REST PRODUCCIÓN:</strong><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-auth\">TOKEN</span>Login</div><div class=\"ep-url\">https://pias-api.suseso.gob.cl/api/servicio/autentificacion/login/service</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-get\">GET</span>Consulta Causante</div><div class=\"ep-url\">https://pias-api.suseso.gob.cl/api/servicio/reconocimiento/service</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-post\">POST</span>Ingreso Reconocimiento</div><div class=\"ep-url\">https://pias-api.suseso.gob.cl/api/servicio/reconocimiento/service</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-post\">POST</span>Actualización Causante</div><div class=\"ep-url\">https://pias-api.suseso.gob.cl/api/servicio/reconocimiento/causante/service</div></div><div class=\"ep-block\"><div class=\"ep-meta\"><span class=\"badge badge-post\">POST</span>Extinción Reconocimiento</div><div class=\"ep-url\">https://pias-api.suseso.gob.cl/api/servicio/reconocimiento/extincion/service</div></div>",
+        "options": [
+            {
+                "label": "⬅️ Volver a Web Service",
+                "reply_id": "web_service"
+            },
+            {
+                "label": "🏠 Volver al inicio",
+                "reply_id": "bienvenida"
+            }
+        ]
+    },
+    {
+        "id": "ws_importantes",
+        "reply": "<strong>[IMPORTANTES]</strong><br><br>Las entidades deben informar toda ejecución de consumo masivo de Web Services en ambiente de productivo al correo <strong>pias@suseso.gob.cl</strong> con una anticipación no menor a cinco (5) días, indicando:<br><ul><li>Código y Nombre de la entidad administradora.</li><li>Número y tipo de transacciones a ejecutar.</li><li>Fecha y hora solicitadas para la actividad: DEBE SER EN HORARIO NO HÁBIL.</li></ul>",
+        "options": [
+            {
+                "label": "⬅️ Volver a Web Service",
+                "reply_id": "web_service"
+            },
+            {
+                "label": "🏠 Volver al inicio",
+                "reply_id": "bienvenida"
+            }
+        ]
+    },
+    {
+        "id": "informe_financiero",
+        "reply": "Información sobre Informes Financieros: <br><br>Aquí puedes agregar los enlaces de descarga o detalles sobre los informes financieros.",
+        "options": [
+            {
+                "label": "🏠 Volver al inicio",
+                "reply_id": "bienvenida"
+            }
+        ]
+    }
+]
